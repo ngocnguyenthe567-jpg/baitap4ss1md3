@@ -1,0 +1,24 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 15;
+
+        int tong = a + b;
+        System.out.printf("Tổng của a và b =%s,%n",tong);
+
+        int hieu = a - b;
+        System.out.printf("hiệu của a và b  là =%s,%n",hieu);
+
+        int tich = a * b;
+        System.out.printf("Tích của a và b là =%s,%n",tich);
+
+        int thuong = a / b;
+        System.out.printf("Thương của a và b là =%s,%n",thuong);
+
+        int thuongCH = a % b;
+        System.out.printf("số dư Thương của a và b là =%s,%n",thuongCH);
+
+
+    }
+}
